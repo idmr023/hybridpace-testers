@@ -214,5 +214,77 @@
     "locale": "en-IN",
     "geo": [12.9716, 77.5946],
     "device": {"name": "Galaxy S24, Chrome (Chromium)", "emulate": "Galaxy S24", "theme": "light", "increase_contrast": true}
+  },
+  {
+    "id": "rosa",
+    "platform": "android",
+    "profile": "Secretaria jubilada, 62, de Lima, poca paciencia con palabras técnicas, usa letra grande. Camina todos los días.",
+    "goal": "Crear su cuenta, pasar la bienvenida, ver sus pasos de hoy en Inicio y crear un reto de pasos para invitar a una amiga con el código.",
+    "locale": "es-PE",
+    "geo": [-12.0464, -77.0428],
+    "device": {"name": "Small phone, Android 11", "profile": "Nexus 5", "android_api": 30, "font_scale": 1.3, "theme": "light"}
+  },
+  {
+    "id": "diego",
+    "platform": "android",
+    "profile": "Estudiante, 22, de Lima, no lee nada, toca rápido, modo oscuro. Corre 5K los fines de semana.",
+    "goal": "Saltar la bienvenida, ir a Deportes, iniciar una carrera en vivo, dejarla correr un minuto, terminarla y revisar el resumen y Mis carreras.",
+    "locale": "es-PE",
+    "geo": [-12.1211, -77.0297],
+    "device": {"name": "Pixel 7, Android 14", "profile": "pixel_7", "android_api": 34, "font_scale": 1.0, "theme": "dark"}
+  },
+  {
+    "id": "carmen",
+    "platform": "android",
+    "profile": "Enfermera jubilada, 70, baja visión, usa la letra más grande de Android (200 %).",
+    "goal": "Crear su cuenta y leer las cinco pestañas (Inicio, Deportes, Gimnasio, Coach, Perfil) sin hacer zoom, anotando todo texto cortado o botón que no se pueda tocar.",
+    "locale": "es-PE",
+    "geo": [-12.0464, -77.0428],
+    "device": {"name": "Pixel 7, Android 14, 200% font", "profile": "pixel_7", "android_api": 34, "font_scale": 2.0, "theme": "light", "increase_contrast": true}
+  },
+  {
+    "id": "luis",
+    "platform": "android",
+    "profile": "Contador, 30, va al gimnasio cuatro veces por semana, quiere registrar pesos y repeticiones.",
+    "goal": "En Gimnasio, crear una rutina nueva con tres ejercicios (los tres pasos), iniciarla, registrar kg y repeticiones de varias series, terminar el entrenamiento y revisar el resumen.",
+    "locale": "es-PE",
+    "geo": [-12.0931, -77.0465],
+    "device": {"name": "Pixel 6, Android 13", "profile": "pixel_6", "android_api": 33, "font_scale": 1.15, "theme": "light"}
+  },
+  {
+    "id": "valeria",
+    "platform": "android",
+    "profile": "Diseñadora, 34, prepara su primera media maratón, usa la app en el bus con mala señal.",
+    "goal": "Preguntarle al Coach qué le toca hoy y a qué ritmo correr 21K, probar el interruptor «Sin IA», y luego abrir Mi semana y el Plan de carrera, saliendo y volviendo a la app.",
+    "locale": "es-PE",
+    "geo": [-12.0464, -77.0428],
+    "device": {"name": "Pixel 5, Android 12", "profile": "pixel_5", "android_api": 31, "font_scale": 1.0, "theme": "dark", "network": "flaky"}
+  },
+  {
+    "id": "jorge",
+    "platform": "android",
+    "profile": "Entrenador de un club de running, 45, usa una tablet para organizar a su grupo.",
+    "goal": "Crear una cuenta de coach, crear un club, revisar el panel de clubes y juzgar si la pantalla grande aprovecha el espacio (menú lateral, columnas).",
+    "locale": "es-PE",
+    "geo": [-12.0464, -77.0428],
+    "device": {"name": "Pixel Tablet, Android 14", "profile": "pixel_tablet", "android_api": 34, "font_scale": 1.0, "theme": "light"}
+  },
+  {
+    "id": "mia",
+    "platform": "android",
+    "profile": "Ingeniera, 27, prueba entradas raras y rechaza todos los permisos (ubicación, notificaciones).",
+    "goal": "Llenar cada campo de texto con tildes, ñ, emoji y texto muy largo: registro, editar perfil, Peso y medidas y Nutrición. Rechazar cada permiso y ver si la app lo explica bien.",
+    "locale": "es-PE",
+    "geo": [-12.0464, -77.0428],
+    "device": {"name": "Pixel 8, Android 15", "profile": "pixel_8", "android_api": 35, "font_scale": 1.0, "theme": "dark"}
+  },
+  {
+    "id": "pedro",
+    "platform": "android",
+    "profile": "Repartidor, 38, daltónico (rojo-verde), celular barato, toca rápido entre entregas.",
+    "goal": "Intentar unirse a una carrera en vivo con un código inventado, abrir la Billetera y la tienda, jugar una vez al Sprint y, al final, eliminar su cuenta desde Perfil.",
+    "locale": "es-PE",
+    "geo": [-12.0464, -77.0428],
+    "device": {"name": "Small phone, Android 10", "profile": "Nexus 5X", "android_api": 29, "font_scale": 1.15, "theme": "light", "color_filter": "deuteranopia"}
   }
 ]
